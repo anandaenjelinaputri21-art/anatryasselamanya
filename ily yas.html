@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tryas ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffd6e7,#ffc1cc,#ffe5ec);
+    font-family:'Patrick Hand',cursive;
+    overflow:hidden;
+}
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+}
+
+.heart{
+    position:absolute;
+    color:#ff5c8a;
+    animation:float 8s linear infinite;
+    opacity:.6;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-120px);
+    }
+}
+
+.container{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.slide{
+    display:none;
+    width:100%;
+    max-width:900px;
+}
+
+.slide.active{
+    display:block;
+}
+
+.card{
+    background:#fff;
+    border-radius:30px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    text-align:center;
+    position:relative;
+    animation:fade .5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.tape{
+    width:120px;
+    height:30px;
+    background:rgba(255,200,200,.6);
+    position:absolute;
+    top:-10px;
+    left:50%;
+    transform:translateX(-50%) rotate(-5deg);
+}
+
+h1{
+    font-size:3rem;
+    color:#ff4d7a;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#ff4d7a;
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+p{
+    font-size:1.8rem;
+    line-height:1.8;
+    color:#444;
+    white-space:pre-line;
+}
+
+.btn{
+    margin-top:30px;
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:#ff5c8a;
+    color:white;
+    font-size:1.2rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.nav{
+    margin-top:20px;
+    text-align:center;
+}
+
+.nav button{
+    padding:12px 25px;
+    margin:5px;
+    border:none;
+    border-radius:30px;
+    background:#ff5c8a;
+    color:white;
+    cursor:pointer;
+}
+
+.place{
+    background:#fff0f5;
+    margin:15px 0;
+    padding:20px;
+    border-radius:20px;
+}
+
+.place h3{
+    color:#ff4d7a;
+    font-size:2rem;
+}
+
+.final{
+    font-size:4rem;
+    color:#ff4d7a;
+}
+
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+
+<!-- SLIDE 1 -->
+<div class="slide active">
+<div class="card">
+<div class="tape"></div>
+
+<h1>Hi, Tryas Maulidan Prasetyo</h1>
+<h2>From Ana Cantik</h2>
+
+<button class="btn" onclick="nextSlide()">
+START HERE ❤️
+</button>
+
+</div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide">
+<div class="card">
+<div class="tape"></div>
+
+<h2>Ana.....</h2>
+
+<p>
+hai yas, ini aku ana orang yang akan selalu sayang kamu,
+orang yang akan selalu pengen deket sama kamu,
+orang yang pengen sama kamu terus selamanya,
+orang yang akan terus nemenin proses kamu dari 0 sekalipun
+</p>
+
+<button class="start-btn" onclick="nextSlide()">
+    Continue ❤️
+</button>
+
+</div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide">
+<div class="card">
+<div class="tape"></div>
+
+<h2>Seberapa sayang aku sama kamu????</h2>
+
+<p>
+aku pengen selamanya sama kamu makanya aku selalu nunggu kamu dan mau nemenin proses kamu sampai kapanpun yas, aku gamau jauh jauh dari kamu jadi tolong jangan tinggalin aku tolong jangan sama orang lain yas karna aku sayang banget sama kamu. aku akan nyoba lagi buat jadi yang kamu mau asalkan kamu ga ninggalin aku dan ga sama orang lain, aku bakal jadi cewe tenang kaya yang kamu kamu bcz i love u makanya aku bakal lakuin itu. aku mohon jangan sama orang lain...
+</p>
+
+<button class="start-btn" onclick="nextSlide()">
+    Continue ❤️
+</button>
+
+</div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide">
+<div class="card">
+<div class="tape"></div>
+
+<h2>tempat yang pengen kita datangin.....</h2>
+
+<div class="place">
+Solo
+
+Kamu dan aku pengennn banget ke solo salah satunya berkunjung ke rumah pak jokowi dan kita main bareng, seru banget deh itu pasti xixixi
+-
+Jogja dan Bandung
+Kota yang pertama kita pilih buat ngedate xixii, aku masih inget banget gimana kita rencanain itu semua, aku bakalan tunggu banget momen itu
+-
+Jerman
+Negara yang pengen kita datengin buat kerja nanti, ahahah lucu banget deh bayanginnya kalo kita kerja di luar negeri bareng
+
+</div>
+<button class="start-btn" onclick="nextSlide()">
+    Continue ❤️
+</button>
+
+</div>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide">
+<div class="card">
+<div class="tape"></div>
+
+<h2>Mungkin kamu dah bosen baca ini</h2>
+
+<p>
+aku minta maaf kalau aku ganggu kamu yas, kamu minta kan istirahat dari ocehanku, omelanku dan keributan sama aku, aku bakal kasih itu yas aku bakal jadi cewe tenang ga akan marah marah dan ngomel ngomel lagi but jangan pergi dan jangan sama orang lain:(
+</p>
+
+<button class="start-btn" onclick="nextSlide()">
+    Continue ❤️
+</button>
+
+</div>
+</div>
+
+<!-- SLIDE 6 -->
+<div class="slide">
+<div class="card">
+<div class="tape"></div>
+
+<p>
+selama ini aku berusaha untuk berubah dan berusaha untuk jaga hubungan kita, aku mau kita terus bareng sampe kita nanti ga ada yang pokonya aku mau sama kamu selamanya even in another life aku bakal milih kamu buat jadi pasanganku, kalo aku dilahirin berkali kali, aku juga bakal milih kamu berkali kali juga dan mungkin kamu salah satu alasan aku ngejawab iya waktu ditanya malaikat mau lahir atau engga....
+</p>
+
+<button class="start-btn" onclick="nextSlide()">
+    Continue ❤️
+</button>
+
+</div>
+</div>
+
+<!-- SLIDE 7 -->
+<div class="slide">
+<div class="card">
+<div class="tape"></div>
+
+<h1 class="final">
+Tryas pls don’t leave me
+</h1>
+
+<button class="start-btn" onclick="nextSlide()">
+    Continue ❤️
+</button>
+
+</div>
+</div>
+
+<!-- SLIDE 8 -->
+<div class="slide">
+<div class="card">
+<div class="tape"></div>
+
+<p>
+Makasi udah diliat ya yas,
+aku berharap banget ini bisa jadi pertimbangan kamu meskipun sulit hehehe tp gimanapun aku berusaha buat bisa selalu sama kamu
+</p>
+
+<h1 style="margin-top:30px;">
+ily ❤️
+</h1>
+
+</div>
+</div>
+
+</div>
+
+<div class="nav">
+<button onclick="prevSlide()">⬅ Previous</button>
+<button onclick="nextSlide()">Next ➡</button>
+</div>
+
+<script>
+
+const slides = document.querySelectorAll(".slide");
+let current = 0;
+
+function showSlide(index){
+slides.forEach(slide=>slide.classList.remove("active"));
+slides[index].classList.add("active");
+}
+
+function nextSlide(){
+if(current < slides.length-1){
+current++;
+showSlide(current);
+}
+}
+
+function prevSlide(){
+if(current > 0){
+current--;
+showSlide(current);
+}
+}
+
+const hearts = document.getElementById('hearts');
+
+for(let i=0;i<30;i++){
+
+let heart = document.createElement('div');
+heart.className='heart';
+heart.innerHTML='❤️';
+
+heart.style.left=Math.random()*100+'%';
+heart.style.fontSize=(20+Math.random()*40)+'px';
+heart.style.animationDuration=(5+Math.random()*8)+'s';
+
+hearts.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
